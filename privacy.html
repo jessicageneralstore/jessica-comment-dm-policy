@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인정보처리방침 — 제시카잡화점 댓글 안내 서비스</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 5rem;
+         font-family: -apple-system, "Segoe UI", "Malgun Gothic", sans-serif;
+         line-height: 1.75; word-break: keep-all; }
+  h1 { font-size: 1.6rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2.25rem; border-top: 1px solid #8883;
+       padding-top: 1.25rem; }
+  .meta { color: #7a7a7a; font-size: .9rem; margin-bottom: 2rem; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .95rem; }
+  th, td { border: 1px solid #8884; padding: .5rem .6rem; text-align: left;
+           vertical-align: top; }
+  th { background: #8881; }
+  .note { background: #8881; border-left: 3px solid #999; padding: .8rem 1rem;
+          margin: 1.25rem 0; font-size: .95rem; }
+  code { font-size: .9em; }
+  footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid #8883;
+           font-size: .9rem; color: #7a7a7a; }
+</style>
+</head>
+<body>
+
+<h1>개인정보처리방침</h1>
+<p class="meta">
+  서비스명: 제시카잡화점 댓글 안내 서비스 (Meta 앱 이름: Jessica Comment DM)<br>
+  운영 계정: Instagram <strong>@jessicageneralstore</strong><br>
+  시행일: 2026년 8월 4일
+</p>
+
+<p>
+  본 서비스는 Instagram 계정 <strong>@jessicageneralstore</strong>의 게시물에 달린
+  댓글 중 상품 문의로 판단되는 댓글을 감지하여, 해당 상품 정보를 안내하기 위한
+  <strong>운영자 본인 계정 전용</strong> 자동화 도구입니다. 제3자의 Instagram 계정을
+  대상으로 서비스를 제공하지 않으며, 회원가입 절차나 별도의 로그인 기능이 없습니다.
+</p>
+
+<h2>1. 수집하는 개인정보 항목</h2>
+<p>
+  이용자가 위 계정의 게시물에 댓글을 작성한 경우에 한하여, Meta(Instagram)가 공식
+  Webhook을 통해 전달하는 다음 정보를 수집합니다. 이용자에게 별도로 정보를 요구하거나
+  입력받지 않습니다.
+</p>
+<table>
+  <tr><th>항목</th><th>내용</th><th>저장 형태</th></tr>
+  <tr>
+    <td>Instagram 사용자 ID</td>
+    <td>댓글 작성자의 계정 식별자</td>
+    <td><strong>단방향 해시로 변환하여 저장</strong> (원본 ID는 영구 저장하지 않음)</td>
+  </tr>
+  <tr><td>Instagram 사용자 이름</td><td>댓글 작성자의 표시용 아이디</td><td>원문</td></tr>
+  <tr><td>댓글 내용</td><td>작성된 댓글 텍스트</td><td>원문</td></tr>
+  <tr><td>게시물 식별자 (mediaId)</td><td>댓글이 달린 게시물 번호</td><td>원문</td></tr>
+  <tr><td>댓글 식별자 (commentId)</td><td>해당 댓글의 고유 번호</td><td>원문</td></tr>
+  <tr><td>이벤트 시각</td><td>댓글 작성 시각 및 처리 단계별 시각</td><td>원문</td></tr>
+  <tr>
+    <td>안내 메시지 발송 기록 및 중복 방지 기록</td>
+    <td>동일한 댓글에 안내가 중복 발송되지 않도록 하기 위한 처리 상태 값</td>
+    <td>원문</td>
+  </tr>
+</table>
+
+<div class="note">
+  <strong>수집하지 않는 정보:</strong> 비밀번호, 연락처, 이메일 주소, 결제 정보,
+  주소, 생년월일, 위치 정보, 기기 식별자, 광고 식별자는 수집하지 않습니다.
+  Instagram 다이렉트 메시지의 대화 내용도 수집하지 않습니다.
+</div>
+
+<h2>2. 개인정보의 이용 목적</h2>
+<ul>
+  <li>게시물 댓글 중 상품 문의 의사가 있는 댓글을 판별하기 위함</li>
+  <li>해당 댓글 작성자에게 문의한 상품의 정보와 구매 링크를 1회 안내하기 위함</li>
+  <li>동일 댓글에 대한 안내가 중복 발송되는 것을 방지하기 위함</li>
+  <li>발송 실패 및 오류 상황을 확인하고 재발을 방지하기 위함</li>
+</ul>
+<p>
+  수집한 정보는 위 목적 외의 용도로 이용하지 않습니다. 광고 타기팅, 프로파일링,
+  자동화된 의사결정에 따른 이용자 평가에 사용하지 않으며, 별도의 마케팅 수신 동의를
+  받아 발송하는 광고성 정보에도 이용하지 않습니다.
+</p>
+
+<h2>3. 보유 및 이용 기간</h2>
+<table>
+  <tr><th>구분</th><th>보유 기간</th></tr>
+  <tr>
+    <td>Meta로부터 수신한 원본 이벤트 데이터</td>
+    <td><strong>72시간</strong> 이내 자동 삭제</td>
+  </tr>
+  <tr>
+    <td>처리 기록 (해시된 사용자 ID, 게시물·댓글 식별자, 처리 시각, 중복 방지 값)</td>
+    <td>수집일로부터 <strong>90일</strong> 이내 삭제</td>
+  </tr>
+  <tr>
+    <td>이용자가 직접 삭제를 요청한 경우</td>
+    <td>요청 확인 후 <strong>30일</strong> 이내 삭제</td>
+  </tr>
+</table>
+<p>
+  보유 기간이 지난 정보는 지체 없이 파기하며, 전자적 파일 형태의 정보는 복구할 수 없는
+  방법으로 삭제합니다.
+</p>
+
+<h2>4. 제3자 제공 및 처리 위탁</h2>
+<p>
+  <strong>수집한 개인정보를 제3자에게 제공하거나 판매하지 않습니다.</strong>
+  개인정보 처리를 외부에 위탁하지 않으며, 국외로 이전하지 않습니다.
+</p>
+<p>
+  데이터는 운영자가 관리하는 로컬 환경에 저장되며, 서비스 동작에 필요한 범위에서
+  Meta Platforms, Inc.의 공식 Instagram API와 통신합니다. 이는 Instagram 서비스
+  이용에 수반되는 통신이며, 별도의 제3자 제공에 해당하지 않습니다.
+</p>
+
+<h2>5. 이용자의 권리와 삭제 요청 방법</h2>
+<p>
+  이용자는 언제든지 자신의 정보에 대한 열람, 정정, 삭제, 처리 정지를 요청할 수 있습니다.
+  요청 방법과 처리 절차는 아래 별도 페이지에 안내되어 있습니다.
+</p>
+<p><a href="./data-deletion.html">→ 사용자 데이터 삭제 요청 안내</a></p>
+<p>
+  가장 간단한 방법은 <strong>작성하신 댓글을 직접 삭제</strong>하는 것입니다. 댓글이
+  삭제되면 해당 댓글을 근거로 한 처리 기록도 위 보유 기간에 따라 삭제됩니다.
+</p>
+
+<h2>6. 쿠팡 파트너스 활동 고지</h2>
+<p>
+  본 서비스가 안내하는 상품 링크에는 쿠팡 파트너스 제휴 링크가 포함될 수 있습니다.
+  운영자는 <strong>쿠팡 파트너스 활동의 일환으로 이에 따른 일정액의 수수료를
+  제공받습니다.</strong> 이용자에게 추가로 부과되는 비용은 없습니다.
+</p>
+<p>
+  링크를 통한 구매 과정에서 발생하는 개인정보(주문자 정보, 결제 정보, 배송지 등)는
+  쿠팡 및 해당 판매자가 각자의 방침에 따라 처리하며, 본 서비스는 이에 접근하거나
+  수집하지 않습니다.
+</p>
+
+<h2>7. 아동의 개인정보</h2>
+<p>
+  본 서비스는 만 14세 미만 아동을 대상으로 하지 않습니다. 만 14세 미만 이용자의 정보가
+  수집된 사실을 확인한 경우 지체 없이 삭제합니다.
+</p>
+
+<h2>8. 안전성 확보 조치</h2>
+<ul>
+  <li>사용자 식별자는 단방향 해시로 변환하여 저장합니다.</li>
+  <li>Meta가 전송한 요청은 서명(HMAC-SHA256) 검증을 통과한 경우에만 처리합니다.</li>
+  <li>인증에 사용되는 비밀값은 데이터 저장소 및 공개 문서와 분리하여 관리합니다.</li>
+  <li>기록에 남기는 정보는 필요한 최소한으로 제한하며, 민감한 값은 마스킹합니다.</li>
+</ul>
+
+<h2>9. 개인정보 보호책임자 및 문의처</h2>
+<p>
+  이메일: <a href="mailto:premierecharlie@gmail.com">premierecharlie@gmail.com</a><br>
+  운영 계정: Instagram <a href="https://www.instagram.com/jessicageneralstore/">@jessicageneralstore</a>
+</p>
+<p>
+  개인정보 침해에 대한 신고나 상담이 필요한 경우 개인정보침해신고센터(privacy.kisa.or.kr,
+  국번 없이 118) 등에 문의하실 수 있습니다.
+</p>
+
+<h2>10. 방침의 변경</h2>
+<p>
+  본 방침의 내용이 변경되는 경우 변경 사항과 시행일을 본 페이지에 게시합니다.
+</p>
+
+<footer>
+  제시카잡화점 · 최종 수정일 2026년 8월 4일
+</footer>
+
+</body>
+</html>
